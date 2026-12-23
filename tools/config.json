@@ -1,0 +1,33 @@
+{
+ "n": 3907,
+ "name": "Savings Streak Coach",
+ "function": "hands-on coach for savings & goals with weekly challenges and progress tracking",
+ "palette": "#38bdf8",
+ "layout": "grid",
+ "port": 39070,
+ "defaults": [
+  150,
+  12.0,
+  6.0,
+  75.0
+ ],
+ "result": [
+  1800.0,
+  675.0,
+  50.0,
+  1125.0
+ ],
+ "inputs": [
+  "Weekly challenge amount",
+  "Weeks in the challenge",
+  "Weeks completed so far",
+  "Success rate so far (%)"
+ ],
+ "outputs": [
+  "Challenge target total",
+  "Set aside so far",
+  "Adherence so far (%)",
+  "Still to go"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M14 66 A46 46 0 0 1 106 66 #38bdf896 56 84 56 74 66 #38bdf864 56 52 56 42 66 #38bdf832 56 22 56 14 66Z\" fill=\"#38bdf8\"/><path d=\"M60 20 V92 A12 12 0 0 0 84 92\" fill=\"none\" stroke=\"#38bdf8\" stroke-width=\"7\" stroke-linecap=\"round\"/></svg>"
+}
